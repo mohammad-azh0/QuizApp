@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="./../styles/question.css" />
+    <link rel="shortcut icon" href="./../img/brian.png" type="image/x-icon" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">
+        <img src="./..//img/brian.png" alt="" />
+        <a href="#"><span>Quiz</span>App</a>
+      </div>
+    </header>
+    <main class="main">
+      <div class="quiz-container">
+        <div class="quiz-header">
+          <div class="quiz-title">
+            <h2>Qusetion</h2>
+          </div>
+          <div class="numberQuestion">
+            <span id="questionCounter">n / m</span>
+          </div>
+        </div>
+        <div class="quiz-content">
+          <div class="question">
+            <h2 id="questionTitle">question</h2>
+          </div>
+          <div class="timerDiv">
+            <div class="timer">
+              <span id="time">0</span>
+              <small>SECEND</small>
+            </div>
+          </div>
+          <div class="answers">
+            <div class="answer-options">
+              <button class="answer-option">
+                <span>A</span>
+              </button>
+              <button class="answer-option">
+                <span>B</span>
+              </button>
+              <button class="answer-option">
+                <span>C</span>
+              </button>
+              <button class="answer-option">
+                <span>D</span>
+              </button>
+            </div>
+          </div>
+          <div class="buttons">
+            <button type="submit" id="newQuestion">Next</button>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="./../js/question.js"></script>
+  </body>
+</html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="./../styles/result.css" />
+    <link rel="shortcut icon" href="./../img/brian.png" type="image/x-icon" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">
+        <img src="./../img/brian.png" alt="" />
+        <a href="#"><span>Quiz</span>App</a>
+      </div>
+    </header>
+    <main class="main">
+      <div class="result-container">
+        <div class="result-icon">
+          <img src="./../img/cup.jpg" alt="" />
+        </div>
+        <div class="result-title">
+          <h2>!Quiz Completed</h2>
+          <span>Gerat job! Here is your result.</span>
+        </div>
+        <div class="result-score">
+          <div class="scoreDiv">
+            <span class="percentage" id="percentage">0%</span>
+            <small class="textScore">YOUR SCORE</small>
+          </div>
+          <h2 class="number-score" id="number-score">0 / 0</h2>
+        </div>
+        <div class="result-stats">
+          <div class="stat-card total">
+            <span class="numberTotal" id="numberTotal">0</span>
+            <small class="textTotal">Total</small>
+          </div>
+          <div class="stat-card wrong">
+            <span class="numberWrong" id="numberWrong">0</span>
+            <small class="textWrong">Wrong</small>
+          </div>
+          <div class="stat-card correct">
+            <span class="numberCorrect" id="numberCorrect">0</span>
+            <small class="textCorrect">Correct</small>
+          </div>
+        </div>
+        <div class="result-action">
+          <button class="try-agin" id="try-Agin">Try Agin</button>
+          <button class="back-home" id="back-home">Back to Home</button>
+        </div>
+      </div>
+    </main>
+    <script src="./../js/result.js"></script>
+  </body>
+</html>

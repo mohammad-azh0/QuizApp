@@ -1,0 +1,662 @@
+[
+  {
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which planet is known as the Red Planet?",
+    "correct_answer": "Mars",
+    "incorrect_answers": [
+      "Venus",
+      "Jupiter",
+      "Mercury"
+    ]
+  },
+  {
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "How many days are there in a leap year?",
+    "correct_answer": "366",
+    "incorrect_answers": [
+      "364",
+      "365",
+      "367"
+    ]
+  },
+  {
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "What is the largest mammal on Earth?",
+    "correct_answer": "Blue whale",
+    "incorrect_answers": [
+      "African elephant",
+      "Giraffe",
+      "Hippopotamus"
+    ]
+  },
+  {
+    "category": "General Knowledge",
+    "difficulty": "easy",
+    "question": "Which instrument is used to measure temperature?",
+    "correct_answer": "Thermometer",
+    "incorrect_answers": [
+      "Barometer",
+      "Compass",
+      "Altimeter"
+    ]
+  },
+  {
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "What is the chemical symbol for gold?",
+    "correct_answer": "Au",
+    "incorrect_answers": [
+      "Ag",
+      "Gd",
+      "Go"
+    ]
+  },
+  {
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "Which language has the most native speakers worldwide?",
+    "correct_answer": "Mandarin Chinese",
+    "incorrect_answers": [
+      "English",
+      "Spanish",
+      "Hindi"
+    ]
+  },
+  {
+    "category": "General Knowledge",
+    "difficulty": "medium",
+    "question": "How many sides does a hexagon have?",
+    "correct_answer": "Six",
+    "incorrect_answers": [
+      "Five",
+      "Seven",
+      "Eight"
+    ]
+  },
+  {
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "Which element has the atomic number 74?",
+    "correct_answer": "Tungsten",
+    "incorrect_answers": [
+      "Osmium",
+      "Platinum",
+      "Rhenium"
+    ]
+  },
+  {
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "What is the smallest prime number greater than 100?",
+    "correct_answer": "101",
+    "incorrect_answers": [
+      "103",
+      "107",
+      "109"
+    ]
+  },
+  {
+    "category": "General Knowledge",
+    "difficulty": "hard",
+    "question": "Which unit is used to measure the frequency of a sound wave?",
+    "correct_answer": "Hertz",
+    "incorrect_answers": [
+      "Decibel",
+      "Watt",
+      "Pascal"
+    ]
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "question": "What gas do plants absorb from the atmosphere during photosynthesis?",
+    "correct_answer": "Carbon dioxide",
+    "incorrect_answers": [
+      "Oxygen",
+      "Nitrogen",
+      "Hydrogen"
+    ]
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "question": "Which part of a plant usually absorbs water from the soil?",
+    "correct_answer": "Roots",
+    "incorrect_answers": [
+      "Leaves",
+      "Flowers",
+      "Stem"
+    ]
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "question": "What is the boiling point of pure water at sea level?",
+    "correct_answer": "100°C",
+    "incorrect_answers": [
+      "90°C",
+      "80°C",
+      "120°C"
+    ]
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "question": "Which organ pumps blood around the human body?",
+    "correct_answer": "Heart",
+    "incorrect_answers": [
+      "Liver",
+      "Lungs",
+      "Kidney"
+    ]
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "question": "What is the basic unit of life?",
+    "correct_answer": "Cell",
+    "incorrect_answers": [
+      "Atom",
+      "Tissue",
+      "Organ"
+    ]
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "question": "Which force keeps planets in orbit around the Sun?",
+    "correct_answer": "Gravity",
+    "incorrect_answers": [
+      "Friction",
+      "Magnetism",
+      "Air resistance"
+    ]
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "question": "What is the pH of a neutral solution at room temperature?",
+    "correct_answer": "7",
+    "incorrect_answers": [
+      "0",
+      "5",
+      "14"
+    ]
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "question": "Which particle in an atom has a negative electric charge?",
+    "correct_answer": "Electron",
+    "incorrect_answers": [
+      "Proton",
+      "Neutron",
+      "Nucleus"
+    ]
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "question": "What is the SI unit of electrical resistance?",
+    "correct_answer": "Ohm",
+    "incorrect_answers": [
+      "Volt",
+      "Ampere",
+      "Watt"
+    ]
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "question": "Which layer of Earth's atmosphere contains most of the ozone layer?",
+    "correct_answer": "Stratosphere",
+    "incorrect_answers": [
+      "Troposphere",
+      "Mesosphere",
+      "Thermosphere"
+    ]
+  },
+  {
+    "category": "Computers",
+    "difficulty": "easy",
+    "question": "What does CPU stand for?",
+    "correct_answer": "Central Processing Unit",
+    "incorrect_answers": [
+      "Computer Personal Unit",
+      "Central Program Utility",
+      "Core Processing User"
+    ]
+  },
+  {
+    "category": "Computers",
+    "difficulty": "easy",
+    "question": "Which device is commonly used to move a pointer on a desktop computer?",
+    "correct_answer": "Mouse",
+    "incorrect_answers": [
+      "Printer",
+      "Speaker",
+      "Scanner"
+    ]
+  },
+  {
+    "category": "Computers",
+    "difficulty": "easy",
+    "question": "Which of these is an example of an operating system?",
+    "correct_answer": "Linux",
+    "incorrect_answers": [
+      "HTML",
+      "HTTP",
+      "USB"
+    ]
+  },
+  {
+    "category": "Computers",
+    "difficulty": "easy",
+    "question": "What does URL stand for?",
+    "correct_answer": "Uniform Resource Locator",
+    "incorrect_answers": [
+      "Universal Reference Link",
+      "Unified Routing Language",
+      "User Resource List"
+    ]
+  },
+  {
+    "category": "Computers",
+    "difficulty": "medium",
+    "question": "Which language is primarily used to structure content on web pages?",
+    "correct_answer": "HTML",
+    "incorrect_answers": [
+      "CSS",
+      "SQL",
+      "Python"
+    ]
+  },
+  {
+    "category": "Computers",
+    "difficulty": "medium",
+    "question": "What does CSS stand for?",
+    "correct_answer": "Cascading Style Sheets",
+    "incorrect_answers": [
+      "Computer Style Syntax",
+      "Creative Styling System",
+      "Colorful Sheet Standard"
+    ]
+  },
+  {
+    "category": "Computers",
+    "difficulty": "medium",
+    "question": "Which data structure follows the Last In, First Out principle?",
+    "correct_answer": "Stack",
+    "incorrect_answers": [
+      "Queue",
+      "Tree",
+      "Graph"
+    ]
+  },
+  {
+    "category": "Computers",
+    "difficulty": "hard",
+    "question": "Which protocol is commonly used to securely transfer web pages?",
+    "correct_answer": "HTTPS",
+    "incorrect_answers": [
+      "FTP",
+      "SMTP",
+      "Telnet"
+    ]
+  },
+  {
+    "category": "Computers",
+    "difficulty": "hard",
+    "question": "In JavaScript, which method creates a new array containing elements that pass a test?",
+    "correct_answer": "filter()",
+    "incorrect_answers": [
+      "forEach()",
+      "push()",
+      "join()"
+    ]
+  },
+  {
+    "category": "Computers",
+    "difficulty": "hard",
+    "question": "What is the time complexity of binary search on a sorted array?",
+    "correct_answer": "O(log n)",
+    "incorrect_answers": [
+      "O(n)",
+      "O(n²)",
+      "O(1)"
+    ]
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "What is the capital city of Japan?",
+    "correct_answer": "Tokyo",
+    "incorrect_answers": [
+      "Kyoto",
+      "Osaka",
+      "Nagoya"
+    ]
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "Which ocean is the largest?",
+    "correct_answer": "Pacific Ocean",
+    "incorrect_answers": [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Arctic Ocean"
+    ]
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "On which continent is Egypt located?",
+    "correct_answer": "Africa",
+    "incorrect_answers": [
+      "Asia",
+      "Europe",
+      "South America"
+    ]
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "question": "Which country is famous for the city of Rome?",
+    "correct_answer": "Italy",
+    "incorrect_answers": [
+      "Greece",
+      "Spain",
+      "Portugal"
+    ]
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "What is the longest river in South America?",
+    "correct_answer": "Amazon River",
+    "incorrect_answers": [
+      "Paraná River",
+      "Orinoco River",
+      "São Francisco River"
+    ]
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "Which mountain range separates much of Europe from Asia?",
+    "correct_answer": "Ural Mountains",
+    "incorrect_answers": [
+      "Alps",
+      "Andes",
+      "Rocky Mountains"
+    ]
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "question": "Which country has the largest land area?",
+    "correct_answer": "Russia",
+    "incorrect_answers": [
+      "Canada",
+      "China",
+      "United States"
+    ]
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "Which African country is completely surrounded by South Africa?",
+    "correct_answer": "Lesotho",
+    "incorrect_answers": [
+      "Eswatini",
+      "Botswana",
+      "Namibia"
+    ]
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "What is the world's deepest known ocean trench?",
+    "correct_answer": "Mariana Trench",
+    "incorrect_answers": [
+      "Tonga Trench",
+      "Java Trench",
+      "Puerto Rico Trench"
+    ]
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "question": "Which strait connects the Black Sea to the Sea of Marmara?",
+    "correct_answer": "Bosphorus Strait",
+    "incorrect_answers": [
+      "Dardanelles Strait",
+      "Gibraltar Strait",
+      "Bering Strait"
+    ]
+  },
+  {
+    "category": "History",
+    "difficulty": "easy",
+    "question": "Which ancient civilization built the pyramids at Giza?",
+    "correct_answer": "Ancient Egyptians",
+    "incorrect_answers": [
+      "Ancient Greeks",
+      "Romans",
+      "Persians"
+    ]
+  },
+  {
+    "category": "History",
+    "difficulty": "easy",
+    "question": "Who was the first person to walk on the Moon?",
+    "correct_answer": "Neil Armstrong",
+    "incorrect_answers": [
+      "Buzz Aldrin",
+      "Yuri Gagarin",
+      "Michael Collins"
+    ]
+  },
+  {
+    "category": "History",
+    "difficulty": "easy",
+    "question": "The ancient city of Rome was founded in which modern-day country?",
+    "correct_answer": "Italy",
+    "incorrect_answers": [
+      "Greece",
+      "Turkey",
+      "Egypt"
+    ]
+  },
+  {
+    "category": "History",
+    "difficulty": "easy",
+    "question": "Which invention is Johannes Gutenberg most associated with in Europe?",
+    "correct_answer": "The movable-type printing press",
+    "incorrect_answers": [
+      "The telescope",
+      "The steam engine",
+      "The compass"
+    ]
+  },
+  {
+    "category": "History",
+    "difficulty": "medium",
+    "question": "In which year did the Berlin Wall fall?",
+    "correct_answer": "1989",
+    "incorrect_answers": [
+      "1979",
+      "1991",
+      "1961"
+    ]
+  },
+  {
+    "category": "History",
+    "difficulty": "medium",
+    "question": "Which empire was ruled by Mansa Musa in the 14th century?",
+    "correct_answer": "Mali Empire",
+    "incorrect_answers": [
+      "Ottoman Empire",
+      "Mongol Empire",
+      "Roman Empire"
+    ]
+  },
+  {
+    "category": "History",
+    "difficulty": "medium",
+    "question": "The Renaissance began in which European country?",
+    "correct_answer": "Italy",
+    "incorrect_answers": [
+      "France",
+      "Germany",
+      "England"
+    ]
+  },
+  {
+    "category": "History",
+    "difficulty": "hard",
+    "question": "Which agreement formally ended the state of war between Germany and the Allied Powers after World War I?",
+    "correct_answer": "Treaty of Versailles",
+    "incorrect_answers": [
+      "Treaty of Utrecht",
+      "Treaty of Paris (1783)",
+      "Congress of Vienna"
+    ]
+  },
+  {
+    "category": "History",
+    "difficulty": "hard",
+    "question": "Which ancient writing system used wedge-shaped marks on clay tablets?",
+    "correct_answer": "Cuneiform",
+    "incorrect_answers": [
+      "Hieroglyphics",
+      "Linear B",
+      "Phoenician alphabet"
+    ]
+  },
+  {
+    "category": "History",
+    "difficulty": "hard",
+    "question": "Which dynasty ruled China immediately before the Ming dynasty?",
+    "correct_answer": "Yuan dynasty",
+    "incorrect_answers": [
+      "Song dynasty",
+      "Qing dynasty",
+      "Tang dynasty"
+    ]
+  },
+  {
+    "category": "Math",
+    "difficulty": "easy",
+    "question": "What is 8 × 7?",
+    "correct_answer": "56",
+    "incorrect_answers": [
+      "54",
+      "48",
+      "64"
+    ]
+  },
+  {
+    "category": "Math",
+    "difficulty": "easy",
+    "question": "What is the value of 15 + 27?",
+    "correct_answer": "42",
+    "incorrect_answers": [
+      "32",
+      "41",
+      "52"
+    ]
+  },
+  {
+    "category": "Math",
+    "difficulty": "easy",
+    "question": "How many degrees are in a right angle?",
+    "correct_answer": "90",
+    "incorrect_answers": [
+      "45",
+      "180",
+      "360"
+    ]
+  },
+  {
+    "category": "Math",
+    "difficulty": "easy",
+    "question": "What is half of 3/4?",
+    "correct_answer": "3/8",
+    "incorrect_answers": [
+      "1/4",
+      "2/3",
+      "3/2"
+    ]
+  },
+  {
+    "category": "Math",
+    "difficulty": "medium",
+    "question": "Solve for x: 3x + 5 = 20.",
+    "correct_answer": "5",
+    "incorrect_answers": [
+      "3",
+      "6",
+      "8"
+    ]
+  },
+  {
+    "category": "Math",
+    "difficulty": "medium",
+    "question": "What is the area of a rectangle with length 9 cm and width 4 cm?",
+    "correct_answer": "36 cm²",
+    "incorrect_answers": [
+      "13 cm²",
+      "26 cm²",
+      "72 cm²"
+    ]
+  },
+  {
+    "category": "Math",
+    "difficulty": "medium",
+    "question": "What is the mean of 4, 6, 8, and 10?",
+    "correct_answer": "7",
+    "incorrect_answers": [
+      "6",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "category": "Math",
+    "difficulty": "hard",
+    "question": "What is the derivative of x² with respect to x?",
+    "correct_answer": "2x",
+    "incorrect_answers": [
+      "x",
+      "x³",
+      "2"
+    ]
+  },
+  {
+    "category": "Math",
+    "difficulty": "hard",
+    "question": "What is the sum of the interior angles of a hexagon?",
+    "correct_answer": "720°",
+    "incorrect_answers": [
+      "540°",
+      "600°",
+      "900°"
+    ]
+  },
+  {
+    "category": "Math",
+    "difficulty": "hard",
+    "question": "If a fair six-sided die is rolled once, what is the probability of rolling a number greater than 4?",
+    "correct_answer": "1/3",
+    "incorrect_answers": [
+      "1/6",
+      "1/2",
+      "2/3"
+    ]
+  }
+]

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="./assets/styles/style.css" />
+    <link rel="shortcut icon" href="./assets/img/brian.png" type="image/x-icon">
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">
+        <img src="./assets/img/brian.png" alt="" />
+        <a href="#"><span>Quiz</span>App</a>
+      </div>
+    </header>
+    <main class="main">
+      <div class="img-brain">
+        <img src="./assets/img/quiz_brain_illustration.png" alt="" />
+      </div>
+      <div class="quiz-setting">
+        <div class="quiz-header">
+          <div class="img-setting">
+            <img src="./assets/img/settings_gear.png" id="imgSetting" alt="" />
+          </div>
+          <div class="quiz-title">
+            <h2>Quiz Setting</h2>
+            <p>Customize your quiz before starting</p>
+          </div>
+        </div>
+        <div class="setting-group">
+          <img src="./assets/img/category_folder.png" alt="" />
+          <label for="selectCategory"> Select a Category </label>
+          <select id="selectCategory">
+            <option value="General Knowledge">General Knowledge</option>
+            <option value="Science">Science</option>
+            <option value="Computers">Computers</option>
+            <option value="Geography">Geography</option>
+            <option value="History">History</option>
+            <option value="Math">Math</option>
+          </select>
+        </div>
+        <div class="setting-group">
+          <img src="./assets/img/question_mark.png" alt="" />
+          <label for="selectNumberQuestion"> number of Question </label>
+          <select id="selectNumberQuestion">
+            <option value="1">1 Question</option>
+            <option value="2">2 Question</option>
+            <option value="3">3 Question</option>
+            <option value="4">4 Question</option>
+            <option value="5">5 Question</option>
+          </select>
+        </div>
+        <div class="setting-group">
+          <img src="./assets/img/difficulty_bars.png" alt="" />
+          <label for="selectDifficulty"> level Difficulty </label>
+          <select id="selectDifficulty">
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+          </select>
+        </div>
+        <div class="setting-group">
+          <img src="./assets/img/quiz_time_clock.png" alt="" />
+          <label for="questionTime"> Quiz Time </label>
+          <select id="questionTime">
+            <option value="30">30 Seconds</option>
+            <option value="60">1 minutes</option>
+            <option value="120">2 minutes</option>
+          </select>
+        </div>
+        <div class="questionButton">
+          <button id="quiz-start">
+            <img src="./assets/img/start_play.png" alt="" />
+            <span>Start Quiz</span>
+          </button>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="./assets/js/script.js"></script>
+  </body>
+</html>
